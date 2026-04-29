@@ -1,0 +1,69 @@
+
+body{
+
+    min-height: 150vh;
+    background-image: linear-gradient(135deg,#0038ff, orange);
+    
+}
+#fotoDuda{
+
+    background-image: url(assets/photos/Eu.jpeg);
+    height: 200px;
+    width: 200px;
+    background-size: cover;
+    background-position:top;
+    background-repeat: no-repeat;
+    border-radius: 75px;
+    position: relative;
+    left: 20px;
+    
+}
+h1{
+    color:white;
+     font-family: "Open Sans", sans-serif;
+     font-size: 1.5rem;
+     font-weight: 700;
+     margin: 33px 0px 27px 0px;
+}
+.ButtonSocial{
+    border-radius: 50px;
+    width: 255px;
+    height: 40px;
+    display: block;
+    background-color: #00000020;
+    color: #ffffff;
+    font-weight: 500;
+    margin-bottom: 27px;
+    position: relative;
+    cursor: pointer;
+
+
+    img{
+        position: absolute;
+        border-radius:25px;
+        height: 24px;
+        left: 42px;
+        top: 9px;
+    }
+p{
+    position: absolute;
+    left: 80px;
+    top: 12px;
+    font-size: 1.125rem;
+    line-height:1.125rem;
+}
+}
+.instaButton{
+    background-color: #00000095;
+}
+#content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    margin-top: 40px;
+}
+.nome{
+    font-family:'Times New Roman', Times, serif;
+}
